@@ -23,7 +23,15 @@ The system automates the processing of sales, cost of goods sold (COGS), operati
 - Daily performance monitoring.
 - Executive financial summaries.
 - Integrated Excel management dashboards.
+## Portfolio Preview
 
+### Management Dashboard
+
+![Management Dashboard](screenshots/Management_Dashboard.png)
+
+### Departmental Performance
+
+![Departmental Performance](screenshots/department-performance.PNG)
 ## Reporting Outputs
 
 The system generates a consolidated Excel management report containing:
